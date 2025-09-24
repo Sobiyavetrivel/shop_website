@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sweet Delights - Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sweet Delights</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Sweets</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Contact Us</h2>
+    <p>We'd love to hear from you! Please fill out the form below.</p>
+
+    <form class="contact-form" action="mailto:youremail@example.com" method="post" enctype="text/plain">
+      <label for="name">Name</label><br />
+      <input type="text" id="name" name="name" required /><br />
+
+      <label for="email">Email</label><br />
+      <input type="email" id="email" name="email" required /><br />
+
+      <label for="message">Message</label><br />
+      <textarea id="message" name="message" rows="5" required></textarea><br />
+
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+
+    <section class="contact-info">
+      <h3>Our Address</h3>
+      <p>The Sweet Delight,
+         341, Raja St, Town Hall,
+         641001, Coimbatore,
+           Tamilnadu  </p>
+
+      <h3>Phone</h3>
+      <p>+91 98765 43210</p>
+
+      <h3>Email</h3>
+      <p>support@sweetdelights.com</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Sweet Delights. All rights reserved.
+  </footer>
+</body>
+</html>
