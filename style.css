@@ -4,7 +4,6 @@
   padding: 0;
 }
 
-
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #fff4e6;
@@ -14,6 +13,17 @@ body {
   display: flex;
   flex-direction: column;
 }
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 60px; 
+  height: auto;
+}
+
 
 header {
   background-color: #f0983b;
@@ -67,31 +77,25 @@ h2, h3 {
   padding: 50px 30px;
   border-radius: 12px;
   text-align: center;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
   margin-bottom: 50px;
-}
-
-.hero h2 {
-  font-size: 2.5rem;
-  margin-bottom: 15px;
+  opacity:60%;
+  color:black;
+  background-size:cover;
+background-image:url("https://vellankifoods.com/cdn/shop/files/2_23f0d06b-6ea2-4ca9-9a7f-0b404aa365e9_460x.jpg?v=1758804739");
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 25px;
-  color: #704b00;
+  color: #141311;
 }
 
 .btn-primary {
-  background-color: #d76c4e;
+  background-color: #e17b62;
   color: white;
-  font-weight: 700;
   padding: 12px 30px;
-  border: none;
   border-radius: 7px;
   cursor: pointer;
-  text-decoration: none;
-  font-size: 1.1rem;
   transition: background-color 0.3s ease;
   display: inline-block;
 }
@@ -102,7 +106,7 @@ h2, h3 {
 
 .products-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+  grid-template-columns: repeat;
   gap: 30px;
 }
 
@@ -114,19 +118,19 @@ h2, h3 {
   text-align: center;
   transition: transform 0.2s ease;
 }
-/* Container for all products in a horizontal layout */
+
 .products-grid {
   display: flex;
   flex-direction: row;
-  overflow-x: auto; /* allows horizontal scrolling on small screens */
+  overflow-x: auto; 
   gap: 20px;
   padding: 20px 0;
 }
 
-/* Individual product cards */
+
 .product-card {
-  flex: 0 0 auto; /* ensures each card maintains its width */
-  width: 300px; /* you can adjust the card width */
+  flex: 0 0 auto; 
+  width: 300px; 
   border: 1px solid #ddd;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
@@ -135,18 +139,11 @@ h2, h3 {
   transition: transform 0.3s ease;
 }
 
-.product-card:hover {
-  transform: translateY(-5px);
-}
-
-/* Product image */
 .product-card img {
   width: 100%;
   height: auto;
   border-radius: 6px;
 }
-
-/* Product content - optional */
 .product-card h3 {
   margin-top: 10px;
   font-size: 1.2em;
@@ -157,7 +154,7 @@ h2, h3 {
 }
 
 .product-card:hover {
-  transform: translateY(-5px);
+  transform:translateY(5px);
   box-shadow: 0 10px 20px rgba(0,0,0,0.15);
 }
 
